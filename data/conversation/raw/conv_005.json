@@ -1,0 +1,24 @@
+{
+  "conversation_id": "conv_005",
+  "customer_id": "cust_005",
+  "conversation_history": [
+    {
+      "message_id": "m1",
+      "timestamp": "2026-03-11T09:30:00Z",
+      "direction": "inbound",
+      "text": "necesito mesh"
+    },
+    {
+      "message_id": "m2",
+      "timestamp": "2026-03-11T09:30:15Z",
+      "direction": "inbound",
+      "text": "la de 3.20x100"
+    },
+    {
+      "message_id": "m3",
+      "timestamp": "2026-03-11T09:30:40Z",
+      "direction": "inbound",
+      "text": "5 pzas"
+    }
+  ]
+}

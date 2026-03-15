@@ -1,0 +1,30 @@
+{
+    "catalog_id": "00",
+    "currency": "MXN",
+    "products": [
+        {
+            "sku": "ALFSTC-013-320100",
+            "family": "lona",
+            "description": "Lona Frontlit BTE",
+            "width_m": 3.2,
+            "length_m": 100,
+            "unity_of_measure": "rollo"
+        },
+        {
+            "sku": "RLMCLC-0909-320100",
+            "family": "mesh",
+            "description": " Lona Mesh CLN 9x9",
+            "width_m": 3.2,
+            "length_m": 100,
+            "unity_of_measure": "rollo"
+        },
+        {
+            "sku": "RVMICS-1A-137050",
+            "family": "microperforado",
+            "description": "Vinil Adhesivo Microperforado",
+            "width_m": 1.37,
+            "length_m": 50,
+            "unity_of_measure": "rollo"
+        }
+    ]
+}

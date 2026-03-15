@@ -1,0 +1,59 @@
+{
+  "document_type": "Oferta_de_Venta",
+  "currency": "MXN",
+  "line_items": [
+    {
+      "sku": "RLMCLC-0909-320100",
+      "qty": 5.0,
+      "requires_human_verification": false
+    }
+  ],
+  "conversation": {
+    "conversation_id": "conv_005",
+    "customer_id": "cust_005",
+    "customer_name": null,
+    "messages": [
+      {
+        "message_id": "m1",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:30:00+00:00",
+        "text": "necesito mesh"
+      },
+      {
+        "message_id": "m2",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:30:15+00:00",
+        "text": "la de 3.20x100"
+      },
+      {
+        "message_id": "m3",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:30:40+00:00",
+        "text": "5 pzas"
+      }
+    ],
+    "line_items": [
+      {
+        "item_id": "06c470ee6ad84bf99ac934a1819456e2",
+        "family": "mesh",
+        "qty": 5.0,
+        "unit": "pzas",
+        "width": 3.2,
+        "length": 100.0,
+        "status": "open",
+        "match_result": {
+          "status": "unique_match",
+          "candidates": [
+            {
+              "sku": "RLMCLC-0909-320100",
+              "family": "mesh",
+              "description": " Lona Mesh CLN 9x9",
+              "width_m": 3.2,
+              "length_m": 100.0
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

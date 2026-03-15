@@ -1,0 +1,31 @@
+{
+  "validated": {
+    "family": {
+      "micro": {
+        "target_value": "microperforado"
+      }
+    },
+    "unit": {
+      "rollos": {
+        "target_value": "rollo"
+      },
+      "piezas": {
+        "target_value": "pieza"
+      },
+      "pza": {
+        "target_value": "pieza"
+      },
+      "pzas": {
+        "target_value": "pieza"
+      }
+    }
+  },
+  "learned": {
+    "family": {
+      "perforado": {
+        "target_value": "microperforado",
+        "support_count": 4
+      }
+    }
+  }
+}

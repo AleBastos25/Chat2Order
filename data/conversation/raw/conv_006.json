@@ -1,0 +1,18 @@
+{
+  "conversation_id": "conv_006",
+  "customer_id": "cust_006",
+  "conversation_history": [
+    {
+      "message_id": "m1",
+      "timestamp": "2026-03-11T09:35:00Z",
+      "direction": "inbound",
+      "text": "necesito microperfroado 1.37x50"
+    },
+    {
+      "message_id": "m2",
+      "timestamp": "2026-03-11T09:35:20Z",
+      "direction": "inbound",
+      "text": "20 roios"
+    }
+  ]
+}

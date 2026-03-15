@@ -1,0 +1,73 @@
+{
+  "document_type": "Oferta_de_Venta",
+  "currency": "MXN",
+  "line_items": [
+    {
+      "sku": "ALFSTC-013-320100",
+      "qty": 20.0,
+      "requires_human_verification": false
+    },
+    {
+      "sku": "RLMCLC-0909-320100",
+      "qty": 5.0,
+      "requires_human_verification": false
+    }
+  ],
+  "conversation": {
+    "conversation_id": "conv_001",
+    "customer_id": "cust_001",
+    "customer_name": null,
+    "messages": [
+      {
+        "message_id": "m1",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:00:00+00:00",
+        "text": "Hola, me ayudas a cotizar 20 rollos de lona 3.20x100 y 5 rollos de mesh 3.20x100"
+      }
+    ],
+    "line_items": [
+      {
+        "item_id": "b3738ebceee14ea783f84bfd744186a2",
+        "family": "lona",
+        "qty": 20.0,
+        "unit": "rollos",
+        "width": 3.2,
+        "length": 100.0,
+        "status": "confirmed",
+        "match_result": {
+          "status": "unique_match",
+          "candidates": [
+            {
+              "sku": "ALFSTC-013-320100",
+              "family": "lona",
+              "description": "Lona Frontlit BTE",
+              "width_m": 3.2,
+              "length_m": 100.0
+            }
+          ]
+        }
+      },
+      {
+        "item_id": "ece2e23220004f2099d8dd9fddaf1ddd",
+        "family": "mesh",
+        "qty": 5.0,
+        "unit": "rollos",
+        "width": 3.2,
+        "length": 100.0,
+        "status": "confirmed",
+        "match_result": {
+          "status": "unique_match",
+          "candidates": [
+            {
+              "sku": "RLMCLC-0909-320100",
+              "family": "mesh",
+              "description": " Lona Mesh CLN 9x9",
+              "width_m": 3.2,
+              "length_m": 100.0
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

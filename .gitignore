@@ -1,0 +1,28 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env and secrets
+.env
+.env.local
+*.pem
+
+# Logs and debug
+*.log
+debug.log
+
+# Optional: keep outputs out of repo (uncomment if you prefer)
+# data/receipts/outputs/
+# data/conversation/output/

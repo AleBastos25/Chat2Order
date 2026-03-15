@@ -1,0 +1,30 @@
+{
+  "conversation_id": "conv_004",
+  "customer_id": "cust_004",
+  "conversation_history": [
+    {
+      "message_id": "m1",
+      "timestamp": "2026-03-11T09:20:00Z",
+      "direction": "inbound",
+      "text": "Cotízame lona 3.20x100 y mesh 3.20x100"
+    },
+    {
+      "message_id": "m2",
+      "timestamp": "2026-03-11T09:20:20Z",
+      "direction": "inbound",
+      "text": "De mesh serían 5"
+    },
+    {
+      "message_id": "m3",
+      "timestamp": "2026-03-11T09:20:40Z",
+      "direction": "inbound",
+      "text": "Y de la lona 20"
+    },
+    {
+      "message_id": "m4",
+      "timestamp": "2026-03-11T09:21:00Z",
+      "direction": "inbound",
+      "text": "Ah, también micro 1.37x50, 5 rollos"
+    }
+  ]
+}

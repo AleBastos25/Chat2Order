@@ -1,0 +1,18 @@
+{
+  "payment_verified": true,
+  "score": 1.0,
+  "amount": 7999.99,
+  "date": "15/02/2026 18:02:45",
+  "tracking_key": "TRK2026021500002222",
+  "Cuenta de retiro": "***9999",
+  "Tipo de operaci\u00f3n": "INTERBANCARIO CON / SIN CHEQUERA",
+  "Banco destino": "BANCO DEL CENTRO",
+  "Cuenta de dep\u00f3sito": "***7788",
+  "Importe": "$ 7,999.99",
+  "Forma de dep\u00f3sito": "MISMO DIA (SPEI)",
+  "Concepto de pago": "LIQUIDACION FACTURA F-2026-19",
+  "Referencia num\u00e9rica": "202619",
+  "Clave de rastreo": "TRK2026021500002222",
+  "Fecha y Hora de Captura": "15/02/2026 18:02:45",
+  "Folio de internet": "9988776655"
+}

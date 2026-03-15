@@ -1,0 +1,24 @@
+{
+  "conversation_id": "conv_007",
+  "customer_id": "cust_007",
+  "conversation_history": [
+    {
+      "message_id": "m1",
+      "timestamp": "2026-03-11T09:40:00Z",
+      "direction": "inbound",
+      "text": "Necesitamos 5 rollos de microperforado 1.37x50"
+    },
+    {
+      "message_id": "m2",
+      "timestamp": "2026-03-11T09:40:20Z",
+      "direction": "inbound",
+      "text": "Perdón, mejor 8"
+    },
+    {
+      "message_id": "m3",
+      "timestamp": "2026-03-11T09:40:45Z",
+      "direction": "inbound",
+      "text": "Bueno no, déjalo en 6"
+    }
+  ]
+}

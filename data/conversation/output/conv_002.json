@@ -1,0 +1,59 @@
+{
+  "document_type": "Oferta_de_Venta",
+  "currency": "MXN",
+  "line_items": [
+    {
+      "sku": "RVMICS-1A-137050",
+      "qty": 5.0,
+      "requires_human_verification": false
+    }
+  ],
+  "conversation": {
+    "conversation_id": "conv_002",
+    "customer_id": "cust_002",
+    "customer_name": null,
+    "messages": [
+      {
+        "message_id": "m1",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:05:00+00:00",
+        "text": "Quiero microperforado"
+      },
+      {
+        "message_id": "m2",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:05:20+00:00",
+        "text": "De 1.37x50"
+      },
+      {
+        "message_id": "m3",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:05:45+00:00",
+        "text": "Necesitamos 5 rollos"
+      }
+    ],
+    "line_items": [
+      {
+        "item_id": "04d0d7c842ec4918859a2e64ccd8a095",
+        "family": "microperforado",
+        "qty": 5.0,
+        "unit": "rollos",
+        "width": 1.37,
+        "length": 50.0,
+        "status": "open",
+        "match_result": {
+          "status": "unique_match",
+          "candidates": [
+            {
+              "sku": "RVMICS-1A-137050",
+              "family": "microperforado",
+              "description": "Vinil Adhesivo Microperforado",
+              "width_m": 1.37,
+              "length_m": 50.0
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

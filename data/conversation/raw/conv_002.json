@@ -1,0 +1,24 @@
+{
+  "conversation_id": "conv_002",
+  "customer_id": "cust_002",
+  "conversation_history": [
+    {
+      "message_id": "m1",
+      "timestamp": "2026-03-11T09:05:00Z",
+      "direction": "inbound",
+      "text": "Quiero microperforado"
+    },
+    {
+      "message_id": "m2",
+      "timestamp": "2026-03-11T09:05:20Z",
+      "direction": "inbound",
+      "text": "De 1.37x50"
+    },
+    {
+      "message_id": "m3",
+      "timestamp": "2026-03-11T09:05:45Z",
+      "direction": "inbound",
+      "text": "Necesitamos 5 rollos"
+    }
+  ]
+}

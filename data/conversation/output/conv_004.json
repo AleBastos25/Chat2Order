@@ -1,0 +1,117 @@
+{
+  "document_type": "Oferta_de_Venta",
+  "currency": "MXN",
+  "line_items": [
+    {
+      "sku": "ALFSTC-013-320100",
+      "qty": 100.0,
+      "requires_human_verification": false
+    },
+    {
+      "sku": "ALFSTC-013-320100",
+      "qty": 20.0,
+      "requires_human_verification": false
+    },
+    {
+      "sku": "RVMICS-1A-137050",
+      "qty": 5.0,
+      "requires_human_verification": false
+    }
+  ],
+  "conversation": {
+    "conversation_id": "conv_004",
+    "customer_id": "cust_004",
+    "customer_name": null,
+    "messages": [
+      {
+        "message_id": "m1",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:20:00+00:00",
+        "text": "Cotízame lona 3.20x100 y mesh 3.20x100"
+      },
+      {
+        "message_id": "m2",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:20:20+00:00",
+        "text": "De mesh serían 5"
+      },
+      {
+        "message_id": "m3",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:20:40+00:00",
+        "text": "Y de la lona 20"
+      },
+      {
+        "message_id": "m4",
+        "direction": "inbound",
+        "timestamp": "2026-03-11T09:21:00+00:00",
+        "text": "Ah, también micro 1.37x50, 5 rollos"
+      }
+    ],
+    "line_items": [
+      {
+        "item_id": "2d4cef59d21b439683d3efcd872a5d14",
+        "family": "lona",
+        "qty": 100.0,
+        "unit": null,
+        "width": 3.2,
+        "length": 100.0,
+        "status": "confirmed",
+        "match_result": {
+          "status": "unique_match",
+          "candidates": [
+            {
+              "sku": "ALFSTC-013-320100",
+              "family": "lona",
+              "description": "Lona Frontlit BTE",
+              "width_m": 3.2,
+              "length_m": 100.0
+            }
+          ]
+        }
+      },
+      {
+        "item_id": "7cac88e9ad45432cb344c8b9017ffd04",
+        "family": "lona",
+        "qty": 20.0,
+        "unit": null,
+        "width": 3.2,
+        "length": 100.0,
+        "status": "open",
+        "match_result": {
+          "status": "unique_match",
+          "candidates": [
+            {
+              "sku": "ALFSTC-013-320100",
+              "family": "lona",
+              "description": "Lona Frontlit BTE",
+              "width_m": 3.2,
+              "length_m": 100.0
+            }
+          ]
+        }
+      },
+      {
+        "item_id": "ee62ffe614d3442ba457ad6c88926011",
+        "family": "microperforado",
+        "qty": 5.0,
+        "unit": "rollos",
+        "width": 1.37,
+        "length": 50.0,
+        "status": "confirmed",
+        "match_result": {
+          "status": "unique_match",
+          "candidates": [
+            {
+              "sku": "RVMICS-1A-137050",
+              "family": "microperforado",
+              "description": "Vinil Adhesivo Microperforado",
+              "width_m": 1.37,
+              "length_m": 50.0
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

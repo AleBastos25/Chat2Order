@@ -1,0 +1,9 @@
+{
+  "payment_verified": false,
+  "internal_comments": "Rejected: COMPROBANTE not found; Missing required keys: ['Importe', 'Clave de rastreo', 'Fecha y Hora de Captura', 'Cuenta de retiro', 'Tipo de operaci\u00f3n', 'Banco destino', 'Cuenta de dep\u00f3sito', 'Forma de dep\u00f3sito', 'Concepto de pago', 'Referencia num\u00e9rica', 'Folio de internet']",
+  "score": 0.32,
+  "reasons": [
+    "COMPROBANTE not found",
+    "Missing required keys: ['Importe', 'Clave de rastreo', 'Fecha y Hora de Captura', 'Cuenta de retiro', 'Tipo de operaci\u00f3n', 'Banco destino', 'Cuenta de dep\u00f3sito', 'Forma de dep\u00f3sito', 'Concepto de pago', 'Referencia num\u00e9rica', 'Folio de internet']"
+  ]
+}

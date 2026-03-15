@@ -1,0 +1,18 @@
+{
+  "payment_verified": true,
+  "score": 1.0,
+  "amount": 48750.0,
+  "date": "14/02/2026 09:15:10",
+  "tracking_key": "ABC1234567890000001",
+  "Cuenta de retiro": "***9999",
+  "Tipo de operaci\u00f3n": "INTERBANCARIO CON / SIN CHEQUERA",
+  "Banco destino": "BANCO GENERICO",
+  "Cuenta de dep\u00f3sito": "***1234",
+  "Importe": "$ 48,750.00",
+  "Forma de dep\u00f3sito": "MISMO DIA (SPEI)",
+  "Concepto de pago": "ANTICIPO ORDEN 45021",
+  "Referencia num\u00e9rica": "999999",
+  "Clave de rastreo": "ABC1234567890000001",
+  "Fecha y Hora de Captura": "14/02/2026 09:15:10",
+  "Folio de internet": "5566778899"
+}

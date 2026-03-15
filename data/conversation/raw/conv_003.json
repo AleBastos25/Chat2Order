@@ -1,0 +1,36 @@
+{
+  "conversation_id": "conv_003",
+  "customer_id": "cust_003",
+  "conversation_history": [
+    {
+      "message_id": "m1",
+      "timestamp": "2026-03-11T09:10:00Z",
+      "direction": "inbound",
+      "text": "Tienes micro?"
+    },
+    {
+      "message_id": "m2",
+      "timestamp": "2026-03-11T09:10:15Z",
+      "direction": "outbound",
+      "text": "Sí, ¿qué medida?"
+    },
+    {
+      "message_id": "m3",
+      "timestamp": "2026-03-11T09:10:30Z",
+      "direction": "inbound",
+      "text": "1.37x50"
+    },
+    {
+      "message_id": "m4",
+      "timestamp": "2026-03-11T09:10:45Z",
+      "direction": "outbound",
+      "text": "¿Cuántos rollos?"
+    },
+    {
+      "message_id": "m5",
+      "timestamp": "2026-03-11T09:11:00Z",
+      "direction": "inbound",
+      "text": "5"
+    }
+  ]
+}

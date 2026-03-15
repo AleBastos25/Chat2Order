@@ -1,0 +1,12 @@
+{
+  "conversation_id": "conv_001",
+  "customer_id": "cust_001",
+  "conversation_history": [
+    {
+      "message_id": "m1",
+      "timestamp": "2026-03-11T09:00:00Z",
+      "direction": "inbound",
+      "text": "Hola, me ayudas a cotizar 20 rollos de lona 3.20x100 y 5 rollos de mesh 3.20x100"
+    }
+  ]
+}
